@@ -1,5 +1,7 @@
 # Sustainable Linguistic Computing
 
+![](Gemini_Generated_Image_a3eb54865d3cc41d.jpeg)
+
 Tools and experiment results for measuring the resource use and energy consumption of small language models (SLMs).
 
 This repository supports reproducible inference benchmarks across different models, hardware platforms, languages, and reasoning settings. Measurements are collected during model runs and exported to Excel reports for comparison.
